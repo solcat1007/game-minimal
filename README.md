@@ -1,5 +1,10 @@
 ﻿# 极简禅意 · 小游戏合集
 
+[![CI](https://github.com/solcat1007/game-minimal/actions/workflows/ci.yml/badge.svg)](https://github.com/solcat1007/game-minimal/actions/workflows/ci.yml)
+![Games](https://img.shields.io/badge/games-6-black)
+![PWA](https://img.shields.io/badge/PWA-offline%20ready-success)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 > 6 款白底黑线极简风格 HTML 小游戏，单文件零依赖，Esc 一键退出。
 > 从炎黄到现代，从墨海到棋盘，禅意尽在这些一笔一画之间。
 
